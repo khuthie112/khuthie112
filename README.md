@@ -14,7 +14,7 @@ I enjoy building practical technology projects and learning how different techno
 - C#
 - SQL
 - HTML & CSS
- Networking & Security
+- Networking & Security
 - Cisco Packet Tracer
 - VLANs
 - OSPF
