@@ -8,13 +8,13 @@ I enjoy building practical technology projects and learning how different techno
 
 🛠️ Skills
 
- Programming
+ # Programming
 - Python
-- Java
 - C#
 - SQL
 - HTML & CSS
-- Networking & Security
+  
+# Networking & Security
 - Cisco Packet Tracer
 - VLANs
 - OSPF
@@ -23,7 +23,8 @@ I enjoy building practical technology projects and learning how different techno
 - Networking Fundamentals
 - Cybersecurity Fundamentals
 
- Tools & Technologies
+ # Tools & Technologies
+ 
 - Git & GitHub
 - Linux / Ubuntu
 - Docker
@@ -33,7 +34,8 @@ I enjoy building practical technology projects and learning how different techno
 - Arduino
 - Raspberry Pi
 
- Projects
+ # Projects
+ 
 🌐 Networking Projects
 Practical networking projects using Cisco Packet Tracer, including VLANs, OSPF, NAT and network configuration.
 
@@ -60,6 +62,5 @@ Specialisation: Network & Security
 - 💼 LinkedIn: *Coming soon*
 - 📧 Email: netshithuhunikhuthadzo03@gmail.com
 
----
 
  Thanks for visiting my GitHub profile!
