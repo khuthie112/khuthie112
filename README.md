@@ -1,16 +1,65 @@
-## Hi there 👋
+ Hi, I'm Khuthadzo Netshithuthuni
 
-<!--
-**khuthie112/khuthie112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Student | Network & Security | AI & Robotics
 
-Here are some ideas to get you started:
+I'm an Information Technology student at Belgium Campus iTversity with an interest in networking, cybersecurity, Data Science, artificial intelligence, and robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical technology projects and learning how different technologies work together to solve real-world problems.
+
+🛠️ Skills
+
+ Programming
+- Python
+- Java
+- C#
+- SQL
+- HTML & CSS
+ Networking & Security
+- Cisco Packet Tracer
+- VLANs
+- OSPF
+- NAT
+- ACLs
+- Networking Fundamentals
+- Cybersecurity Fundamentals
+
+ Tools & Technologies
+- Git & GitHub
+- Linux / Ubuntu
+- Docker
+- MySQL
+- Oracle
+- Power BI
+- Arduino
+- Raspberry Pi
+
+ Projects
+🌐 Networking Projects
+Practical networking projects using Cisco Packet Tracer, including VLANs, OSPF, NAT and network configuration.
+
+🐧 Linux & DevOps Projects
+Practical work involving Linux, Git, Docker and DevOps concepts.
+
+🎓 Education
+Diploma in Information Technology  
+Belgium Campus iTversity  
+Pretoria, South Africa
+
+Specialisation: Network & Security
+
+📚 Currently Learning
+
+- Network & Security
+- Artificial Intelligence
+- Machine Learning
+- Robotics
+- DevOps
+- 
+ 📫 Connect With Me
+
+- 💼 LinkedIn: *Coming soon*
+- 📧 Email: netshithuhunikhuthadzo03@gmail.com
+
+---
+
+ Thanks for visiting my GitHub profile!
